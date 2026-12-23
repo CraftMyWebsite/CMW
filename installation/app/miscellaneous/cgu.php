@@ -9,7 +9,7 @@
                 destiné à créer un site web pour serveur Minecraft.</p>
             <p>CraftMyWebsite n'est pas affilié à Mojang.</p>
             <p>Un hébergement web externe ou local est requis pour son bon fonctionnement.</p>
-            <p>CraftMyWebsite est un projet fondé par Vladort (Vladimir K.).</p>
+            <p>CraftMyWebsite est un projet fondé par l'équipe CraftMyWebsite.</p>
             <p>CraftMyWebsite est gratuit et open-source, vous êtes donc libre de modifier son code informatique à votre
                 guise
                 en respectant les règles imposées ci-dessous.</p>
@@ -69,7 +69,7 @@
             <p>&nbsp;</p>
             <p>&nbsp;&nbsp; &nbsp; &nbsp;<strong><u>3°,1 Explications</u></strong></p>
             <p>&nbsp;</p>
-            <p>CraftMyWebsite est déclaré au nom de Vladimir K. sous la licence Creative Commons BY-NC-ND 4.0 .</p>
+            <p>CraftMyWebsite est déclaré au nom de l'équipe CraftMyWebsite sous la licence Creative Commons BY-NC-ND 4.0 .</p>
             <p>La licence est disponible publiquement à ce lien&nbsp;: <a
                     href="https://creativecommons.org/licenses/by-nc-nd/4.0/">https://creativecommons.org/licenses/by-nc-nd/4.0/</a>
             </p>
