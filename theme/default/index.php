@@ -54,7 +54,7 @@ $_Theme_ = $configTheme->GetTableau();
     <meta name="twitter:description" content="<?= $_Serveur_['General']['description'] ?>">
     <meta name="twitter:image" content="https://<?= $_SERVER['SERVER_NAME'] ?>/favicon.ico">
 
-    <meta name="author" content="CraftMyWebsite, TheTueurCiTy, <?= $_Serveur_['General']['name']; ?>" />
+    <meta name="author" content="CraftMyWebsite, <?= $_Serveur_['General']['name']; ?>" />
     <meta name="publisher" content="<?= $_SERVER['SERVER_NAME'] ?>"/>
     <meta name="description" content="<?= $_Serveur_['General']['description'] ?>">
     <meta name="copyright" content="CraftMyWebsite, <?= $_Serveur_['General']['name']; ?>"/>

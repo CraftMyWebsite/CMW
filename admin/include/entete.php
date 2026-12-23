@@ -10,7 +10,7 @@
     <meta name="language" content="fr,fr-fr">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="description" content="Panel administrateur CraftMyWebsite">
-    <meta name="author" content="CraftMyWebsite, TheTueurCity (Vladimir), Bootstrap">
+    <meta name="author" content="CraftMyWebsite, Bootstrap">
 
     <link rel="stylesheet" href="./admin/assets/css/bootstrap.css">
     <link rel="stylesheet" href="./admin/assets/css/main.css">

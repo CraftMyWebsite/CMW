@@ -36,7 +36,7 @@ require ('include/version.php');
     <meta name="twitter:description" content="<?= $_Serveur_['General']['description'] ?>">
     <meta name="twitter:image" content="https://<?= $_SERVER['SERVER_NAME'] ?>/favicon.ico">
 
-    <meta name="author" content="CraftMyWebsite, TheTueurCiTy, <?= $_Serveur_['General']['name']; ?>" />
+    <meta name="author" content="CraftMyWebsite, <?= $_Serveur_['General']['name']; ?>" />
     <meta name="publisher" content="<?= $_SERVER['SERVER_NAME'] ?>"/>
     <meta name="description" content="<?= $_Serveur_['General']['description'] ?>">
     <meta name="keywords" content="<?= isset($_Serveur_['General']['keywords']) & !empty($_Serveur_['General']['keywords']) ? $_Serveur_['General']['keywords'] : 'Minecraft CraftMyWebSite Vote' ?>">
