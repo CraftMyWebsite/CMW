@@ -8,7 +8,7 @@
     <meta name="language" content="fr,fr-fr">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="description" content="NOPE..">
-    <meta name="author" content="CraftMyWebsite, TheTueurCity (Vladimir), Teyir">
+    <meta name="author" content="CraftMyWebsite, Teyir">
 
     <title>NOPE</title>
 

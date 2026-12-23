@@ -60,7 +60,7 @@
             <p>&nbsp;</p>
             <p>Si votre CMS est bloqué vous devez tout d'abord modifier le footer comme demandé dans la loi du footer.
                 Ensuite
-                vous devez contacter uniquement TheTueurCity ou IniActiviti sur le forum officiel.</p>
+                vous devez contacter uniquement l'équipe CraftMyWebsite ou IniActiviti sur le forum officiel.</p>
             <p>Votre CMS ne sera débloqué qu'une seule et unique fois, votre CMS restera bloqué au bout de la deuxième
                 fois que
                 le CMS est bloqué.</p>
@@ -186,7 +186,7 @@
                     <p>Au bout de 400 téléchargements de votre ressource vous obtenez à votre demande le grade
                         «&nbsp;Développeur&nbsp;» sur le forum officiel qui change votre titre en
                         «&nbsp;Développeur&nbsp;» à la
-                        place de votre titre actuel, contactez TheTueurCity ou IniActiviti par message privé sur le
+                        place de votre titre actuel, contactez l'équipe CraftMyWebsite ou IniActiviti par message privé sur le
                         forum.</p>
 
                     <p>&nbsp;</p>
