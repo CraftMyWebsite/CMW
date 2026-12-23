@@ -45,7 +45,7 @@ Cette nouvelle version tourne la page d'un chapitre de CraftMyWebsite, en effet 
 
 Je tiens vraiment à remercier toutes les personnes qui ont travaillé sur CMW 1.X depuis les débuts de ce merveilleux projet.
 
-TheTueurCity, Lucerno, DogeMVP, SawnFx, Cersus, Florentlife, Oxykis, Ethanox, Emilien52, PinglsDzn, Mario359, Guedesite, BadiiiX, Pandax, deadfire, Teyir,  MrFlamme26, Noxeg, CapDRAKE, Z0mblard, vasilidev et bien d'autres...
+L'équipe CraftMyWebsite, Lucerno, DogeMVP, SawnFx, Cersus, Florentlife, Oxykis, Ethanox, Emilien52, PinglsDzn, Mario359, Guedesite, BadiiiX, Pandax, deadfire, Teyir,  MrFlamme26, Noxeg, CapDRAKE, Z0mblard, vasilidev et bien d'autres...
 
 On se retrouve prochainement pour l'arrivée de la 2.0 !
 
